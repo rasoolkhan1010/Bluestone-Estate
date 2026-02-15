@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bluestone Estate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO ANIMATION -->
+<div id="intro">
+  <div class="intro-logo">
+    <span>B</span><span>L</span><span>U</span><span>E</span>
+    <span>S</span><span>T</span><span>O</span><span>N</span><span>E</span>
+  </div>
+  <div class="intro-sub">ESTATE</div>
+</div>
+
+<!-- WEBSITE CONTENT -->
+<div id="website">
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Bluestone Estate</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#properties">Properties</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="themeToggle">🌙</button>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Life Needs Space.<br>Space Needs Bluestone.</h1>
+    <p>Premium Real Estate Services</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search property type...">
+      <button onclick="searchProperty()">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROPERTIES -->
+<section class="properties" id="properties">
+  <h2>Featured Properties</h2>
+  <div class="property-grid">
+    <div class="card">
+  <span class="badge">For Sale</span>
+  <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914">
+  <h3>Primex Apartment</h3>
+  <p>₹58 Lakh</p>
+</div>
+
+
+    <div class="card">
+      <span class="badge">For Sale</span>
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9">
+      <h3>Luxury Villa</h3>
+      <p>₹2.8 Crore</p>
+    </div>
+
+    <div class="card">
+      <span class="badge rent">For Rent</span>
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d">
+      <h3>Modern Apartment</h3>
+      <p>₹40,000 / month</p>
+    </div>
+
+    <div class="card">
+      <span class="badge">For Sale</span>
+      <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+      <h3>Corporate Office</h3>
+      <p>₹4.5 Crore</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div>Property Buying</div>
+    <div>Property Selling</div>
+    <div>Property Rental</div>
+    <div>Investment Consulting</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2>About Bluestone Estate</h2>
+  <p>
+    Bluestone Estate helps individuals and businesses find the perfect
+    property. Our mission is to connect people with spaces where life
+    grows, businesses expand, and investments succeed.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Bluestone Estate</h2>
+
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Tell us what property you need" required></textarea>
+    <button type="submit">Send Inquiry</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Bluestone Estate. All Rights Reserved.</p>
+</footer>
+
+</div> <!-- END WEBSITE -->
+
+<script src="script.js"></script>
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/916303516156" target="_blank" class="whatsapp">
+  💬
+</a>
+</body>
+</html>

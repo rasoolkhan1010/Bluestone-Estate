@@ -1,0 +1,92 @@
+body{margin:0;font-family:Arial;background:#0b1220;color:white}
+
+/* website hidden initially */
+#website{opacity:0;transition:opacity 1.2s ease}
+
+/* INTRO SCREEN */
+#intro{
+position:fixed;inset:0;background:#05070d;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+z-index:9999
+}
+
+.intro-logo span{
+font-size:64px;color:#2563eb;opacity:0;transform:translateY(40px);
+display:inline-block;animation:reveal .6s forwards
+}
+.intro-logo span:nth-child(1){animation-delay:.1s}
+.intro-logo span:nth-child(2){animation-delay:.2s}
+.intro-logo span:nth-child(3){animation-delay:.3s}
+.intro-logo span:nth-child(4){animation-delay:.4s}
+.intro-logo span:nth-child(5){animation-delay:.5s}
+.intro-logo span:nth-child(6){animation-delay:.6s}
+.intro-logo span:nth-child(7){animation-delay:.7s}
+.intro-logo span:nth-child(8){animation-delay:.8s}
+.intro-logo span:nth-child(9){animation-delay:.9s}
+
+.intro-sub{letter-spacing:8px;margin-top:15px;opacity:0;animation:fadeIn 1s forwards 1.4s}
+
+@keyframes reveal{to{opacity:1;transform:translateY(0);text-shadow:0 0 20px #3b82f6,0 0 45px #3b82f6}}
+@keyframes fadeIn{to{opacity:1}}
+
+nav{display:flex;justify-content:space-between;padding:20px 50px;background:#0f172a}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{color:white;text-decoration:none}
+
+.hero{height:90vh;background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c')center/cover;display:flex;align-items:center;justify-content:center;position:relative}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.hero-content{position:relative;text-align:center}
+.search-box{margin-top:20px}
+.search-box input{padding:10px;width:250px}
+.search-box button{padding:10px;background:#2563eb;border:none;color:white}
+
+.properties,.services,.about,.contact{padding:80px 40px;text-align:center}
+.property-grid{display:flex;gap:30px;justify-content:center;flex-wrap:wrap}
+.card{background:#111827;padding:15px;width:300px;border-radius:10px}
+.card img{width:100%;border-radius:10px}
+
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.service-grid div{background:#1f2937;padding:20px;border-radius:10px}
+
+form input,form textarea{display:block;width:300px;margin:10px auto;padding:10px}
+form button{padding:12px 30px;background:#2563eb;border:none;color:white}
+
+footer{background:#020617;padding:20px;text-align:center}
+/* WhatsApp Button */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:26px;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+box-shadow:0 0 15px rgba(0,0,0,.3);
+z-index:999;
+}
+
+/* Theme Button */
+#themeToggle{
+background:#2563eb;
+border:none;
+color:white;
+padding:8px 12px;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* LIGHT MODE */
+.light{
+background:#f1f5f9;
+color:#0f172a;
+}
+.light nav{background:#e2e8f0}
+.light .card{background:white;color:black}
+.light footer{background:#cbd5e1}
+
